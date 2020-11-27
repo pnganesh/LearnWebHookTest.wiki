@@ -1,1 +1,1 @@
-This is to test Git web hooks with Azure serverless functions!!!
+This is to test Git web hooks with Azure serverless functions!!
